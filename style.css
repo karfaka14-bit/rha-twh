@@ -1,0 +1,274 @@
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+}
+
+
+
+
+.header {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.features-section {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f7f7f7;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-item {
+    text-align: center;
+    max-width: 250px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.feature-item .icon {
+    font-size: 40px;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.products {
+    padding: 40px 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+
+.product img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.all-products {
+    padding: 40px 20px;
+}
+
+.all-products .product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.social-media {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.social-media ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.social-media li {
+    margin-bottom: 10px;
+}
+
+.social-media a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    clear: both;
+}
+
+footer p {
+    margin: 0;
+    }
+    .product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    }
+    .all-products h2{
+        text-align: center;
+    }
+ .products h2{
+    text-align: center;
+     /*خاصة بصورة الموقع;*/
+ }
+ .store-image {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.store-image img {
+    width: 100%;
+    /* width: 200px;*/
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+   /*النهاية*/
+   /* شريط التنقل العلوي */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar .logo img {
+    height: 50px;
+}
+
+.navbar .nav-icons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.navbar .nav-icons a, .navbar .nav-icons .menu-button {
+    font-size: 24px;
+    text-decoration: none;
+    color: #333;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* النهاية
+.like-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 20px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.like-btn:hover {
+  color: #ff69b4;
+}
+
+.like-btn.liked {
+  color: #ff69b4;
+}
+*/
+
+
+.social-media {
+  font-family: Arial, sans-serif;
+}
+
+.social-media h2 {
+  margin-bottom: 10px;
+}
+
+.social-media ul {
+  list-style: none;
+  padding: 0;
+}
+
+.social-media li {
+  margin: 8px 0;
+}
+
+.social-media a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #ece5e5;
+  transition: color 0.3s ease;
+}
+
+.social-media a i {
+  margin-right: 8px;
+  font-size: 20px;
+}
+
+/* ألوان خاصة بكل أيقونة */
+.social-media a .fa-twitter {
+  color: #1DA1F2;
+}
+
+.social-media a .fa-facebook {
+  color: #1877F2;
+
+}
+.social-media a .fa-Instagram {
+  color: #1877F2;
+  
+}
+
+.social-media a .fa-whatsapp {
+  color: #25D366;
+}
+
+/* تأثير عند المرور بالماوس  Instagram*/
+.social-media a:hover {
+  color: #4e13d6;
+}
+
+.like-container {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center; /* في النص */
+    align-items: center;
+    gap: 6px;
+}
+
+.like-btn {
+    cursor: pointer;
+    font-size: 26px;
+    color: gray;
+    transition: color 0.3s;
+}
+
+.like-btn.liked {
+    color: red;
+    animation: pop 0.3s ease; /* تطبيق الانيميشن */
+}
+
+.like-count {
+    font-size: 18px;
+    color: #333;
+}
+
+/* حركة تكبير وتصغير */
+@keyframes pop {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.4); }
+    100% { transform: scale(1); }
+}
